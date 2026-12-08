@@ -46,6 +46,7 @@
 ## Inference platforms
 
 - [LM Studio](https://lmstudio.ai/) - discover, download and run local LLMs
+- [AgentDo](https://ad9.ai/en/) - native Rust desktop AI workspace (Windows & macOS, `$0` forever BYOK + Ollama/LM Studio) with side-by-side Context Deck (`⌘+.` / `Ctrl+Shift+.`), 1-click setup/repair for 22 local AI tools, 1-second SHA-256 config rollback, and 100% offline AI Coding Wrapped
 - <img src="https://img.shields.io/github/stars/menloresearch/jan?style=social" height="17" align="texttop"/> [jan](https://github.com/menloresearch/jan) - an open source alternative to ChatGPT that runs 100% offline on your computer
 - <img src="https://img.shields.io/github/stars/mudler/LocalAI?style=social" height="17" align="texttop"/> [LocalAI](https://github.com/mudler/LocalAI) -  the free, open-source alternative to OpenAI, Claude and others
 - <img src="https://img.shields.io/github/stars/ChatBoxAI/ChatBox?style=social" height="17" align="texttop"/> [ChatBox](https://github.com/ChatBoxAI/ChatBox) - user-friendly desktop client app for AI models/LLMs
