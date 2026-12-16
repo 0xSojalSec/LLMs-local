@@ -199,6 +199,7 @@
 
 ### Agent Frameworks
 
+- <img src="https://img.shields.io/github/stars/joenayer/computer-use-mini?style=social" height="17" align="texttop"/> [computer-use-mini](https://github.com/joenayer/computer-use-mini) - single ~8 MB Rust MCP server for driving signed-in Chrome, background desktop GUI, persistent PTY shells, and local files
 - <img src="https://img.shields.io/github/stars/Significant-Gravitas/AutoGPT?style=social" height="17" align="texttop"/> [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - a powerful platform that allows you to create, deploy, and manage continuous AI agents that automate complex workflows
 - <img src="https://img.shields.io/github/stars/langflow-ai/langflow?style=social" height="17" align="texttop"/> [langflow](https://github.com/langflow-ai/langflow) - a powerful tool for building and deploying AI-powered agents and workflows
 - <img src="https://img.shields.io/github/stars/langchain-ai/langchain?style=social" height="17" align="texttop"/> [langchain](https://github.com/langchain-ai/langchain) - build context-aware reasoning applications
