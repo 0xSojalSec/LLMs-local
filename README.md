@@ -273,6 +273,7 @@
 - <img src="https://img.shields.io/github/stars/trycua/cua?style=social" height="17" align="texttop"/> [cua](https://github.com/trycua/cua) - the Docker Container for Computer-Use AI Agents
 - <img src="https://img.shields.io/github/stars/OthersideAI/self-operating-computer?style=social" height="17" align="texttop"/> [self-operating-computer](https://github.com/OthersideAI/self-operating-computer) - a framework to enable multimodal models to operate a computer
 - <img src="https://img.shields.io/github/stars/simular-ai/Agent-S?style=social" height="17" align="texttop"/> [Agent-S](https://github.com/simular-ai/Agent-S) - an open agentic framework that uses computers like a human
+- <img src="https://img.shields.io/github/stars/emreocell/Praxi-Bot?style=social" height="17" align="texttop"/> [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) - a local-first, open-source AI agent platform built with Rust and Tauri that can drive a browser and desktop apps, with approval before actions that change something
 
 [Back to Table of Contents](#table-of-contents)
 
