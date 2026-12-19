@@ -273,6 +273,7 @@
 - <img src="https://img.shields.io/github/stars/trycua/cua?style=social" height="17" align="texttop"/> [cua](https://github.com/trycua/cua) - the Docker Container for Computer-Use AI Agents
 - <img src="https://img.shields.io/github/stars/OthersideAI/self-operating-computer?style=social" height="17" align="texttop"/> [self-operating-computer](https://github.com/OthersideAI/self-operating-computer) - a framework to enable multimodal models to operate a computer
 - <img src="https://img.shields.io/github/stars/simular-ai/Agent-S?style=social" height="17" align="texttop"/> [Agent-S](https://github.com/simular-ai/Agent-S) - an open agentic framework that uses computers like a human
+- <img src="https://img.shields.io/github/stars/EschatiaLabs/localdive?style=social" height="17" align="texttop"/> [localdive](https://github.com/EschatiaLabs/localdive) - the #1 fully local, free and open source alternative to OpenAI Skydive, a voice assistant that points and clicks with local models
 
 [Back to Table of Contents](#table-of-contents)
 
