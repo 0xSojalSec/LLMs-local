@@ -91,6 +91,7 @@
 - [LLM Explorer](https://llm-explorer.com/) - explore list of the open-source LLM models
 - [Dubesor LLM Benchmark table](https://dubesor.de/benchtable) - small-scale manual performance comparison benchmark
 - [oobabooga benchmark](https://oobabooga.github.io/benchmark.html) - a list sorted by size (on disk) for each score
+- [NoctHost GPU LLM Speed](https://nocthost.com/gpu-llm-speed) - Ollama GPU inference throughput benchmarks with a public JSON pricing and performance API
 
 [Back to Table of Contents](#table-of-contents)
 
