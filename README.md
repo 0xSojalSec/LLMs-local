@@ -307,6 +307,7 @@
 - <img src="https://img.shields.io/github/stars/NVIDIA/garak?style=social" height="17" align="texttop"/> [garak](https://github.com/NVIDIA/garak) - the LLM vulnerability scanner from NVIDIA
 - <img src="https://img.shields.io/github/stars/Giskard-AI/giskard?style=social" height="17" align="texttop"/> [giskard](https://github.com/Giskard-AI/giskard) - an open-source evaluation & testing for AI & LLM systems
 - <img src="https://img.shields.io/github/stars/Agenta-AI/agenta?style=social" height="17" align="texttop"/> [agenta](https://github.com/Agenta-AI/agenta) - an open-source LLMOps platform: prompt playground, prompt management, LLM evaluation, and LLM observability all in one place
+- <img src="https://img.shields.io/github/stars/neomundi-io/n8n-nodes-neomundi?style=social" height="17" align="texttop"/> [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare two recorded agent missions locally to find the workflow step whose reported usage changed.
 
 [Back to Table of Contents](#table-of-contents)
 
