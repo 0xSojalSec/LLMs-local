@@ -328,6 +328,8 @@
 - <img src="https://img.shields.io/github/stars/OpenRLHF/OpenRLHF?style=social" height="17" align="texttop"/> [OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) - an easy-to-use, high-performance open-source RLHF framework built on Ray, vLLM, ZeRO-3 and HuggingFace Transformers, designed to make RLHF training simple and accessible
 - <img src="https://img.shields.io/github/stars/kiln-ai/kiln?style=social" height="17" align="texttop"/> [Kiln](https://github.com/kiln-ai/kiln) - the easiest tool for fine-tuning LLM models, synthetic data generation, and collaborating on datasets
 - <img src="https://img.shields.io/github/stars/e-p-armstrong/augmentoolkit?style=social" height="17" align="texttop"/> [augmentoolkit](https://github.com/e-p-armstrong/augmentoolkit) - train an open-source LLM on new facts
+- <img src="https://img.shields.io/github/stars/parsa-p2p/neural-nce?style=social" height="17" align="texttop"/> [Neural NCE](https://github.com/parsa-p2p/neural-nce) - zero-touch local GGUF training engine for 6 GB VRAM GPUs: expand Shared-Expert FFN neurons (4B–35B MoE, 0 original weight bytes modified) with Script-Matched Conditional Uncensored Mode and Single-Language Lock
+
 
 [Back to Table of Contents](#table-of-contents)
 
